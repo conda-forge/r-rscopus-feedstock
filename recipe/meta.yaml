@@ -3,7 +3,7 @@
 
 package:
   name: r-rscopus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ec0286081f259fbb11b872db7612b61f10d5b15940f83c9aef223b0d4d61dad4
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
